@@ -1,0 +1,1752 @@
+{
+	"Version": 3,
+	"Parameters": [
+		{
+			"Id": "ParamAngleX",
+			"GroupId": "",
+			"Name": "Angle X"
+		},
+		{
+			"Id": "ParamAngleY",
+			"GroupId": "",
+			"Name": "Angle Y"
+		},
+		{
+			"Id": "ParamAngleZ",
+			"GroupId": "",
+			"Name": "Angle Z"
+		},
+		{
+			"Id": "ParamEyeLOpen",
+			"GroupId": "",
+			"Name": "EyeL Open"
+		},
+		{
+			"Id": "ParamEyeLSmile",
+			"GroupId": "",
+			"Name": "EyeL Smile"
+		},
+		{
+			"Id": "ParamEyeROpen",
+			"GroupId": "",
+			"Name": "EyeR Open"
+		},
+		{
+			"Id": "ParamEyeRSmile",
+			"GroupId": "",
+			"Name": "EyeR Smile"
+		},
+		{
+			"Id": "ParamEyeBallX",
+			"GroupId": "",
+			"Name": "Eyeball X"
+		},
+		{
+			"Id": "ParamEyeBallY",
+			"GroupId": "",
+			"Name": "Eyeball Y"
+		},
+		{
+			"Id": "ParamBrowLY",
+			"GroupId": "",
+			"Name": "BrowL Y"
+		},
+		{
+			"Id": "ParamBrowRY",
+			"GroupId": "",
+			"Name": "BrowR Y"
+		},
+		{
+			"Id": "ParamBrowLX",
+			"GroupId": "",
+			"Name": "BrowL X"
+		},
+		{
+			"Id": "ParamBrowRX",
+			"GroupId": "",
+			"Name": "BrowR X"
+		},
+		{
+			"Id": "ParamBrowLAngle",
+			"GroupId": "",
+			"Name": "BrowL Angle"
+		},
+		{
+			"Id": "ParamBrowRAngle",
+			"GroupId": "",
+			"Name": "BrowR Angle"
+		},
+		{
+			"Id": "ParamBrowLForm",
+			"GroupId": "",
+			"Name": "BrowL Form"
+		},
+		{
+			"Id": "ParamBrowRForm",
+			"GroupId": "",
+			"Name": "BrowR Form"
+		},
+		{
+			"Id": "ParamMouthForm",
+			"GroupId": "",
+			"Name": "Mouth Form"
+		},
+		{
+			"Id": "ParamMouthOpenY",
+			"GroupId": "",
+			"Name": "Mouth Open"
+		},
+		{
+			"Id": "ParamCheek",
+			"GroupId": "",
+			"Name": "Cheek"
+		},
+		{
+			"Id": "ParamBodyAngleX",
+			"GroupId": "",
+			"Name": "Body X"
+		},
+		{
+			"Id": "ParamBodyAngleY",
+			"GroupId": "",
+			"Name": "Body Y"
+		},
+		{
+			"Id": "ParamBodyAngleZ",
+			"GroupId": "",
+			"Name": "Body Z"
+		},
+		{
+			"Id": "ParamBreath",
+			"GroupId": "",
+			"Name": "Breath"
+		},
+		{
+			"Id": "ParamHairFront",
+			"GroupId": "",
+			"Name": "Hair Move Front"
+		},
+		{
+			"Id": "ParamHairSide",
+			"GroupId": "",
+			"Name": "Hair Move Side"
+		},
+		{
+			"Id": "ParamHairBack",
+			"GroupId": "",
+			"Name": "Hair Move Back"
+		},
+		{
+			"Id": "ParamFocus",
+			"GroupId": "",
+			"Name": "Eye width"
+		},
+		{
+			"Id": "ParamIrisSize",
+			"GroupId": "",
+			"Name": "Pupil size"
+		},
+		{
+			"Id": "ParamShine",
+			"GroupId": "",
+			"Name": "Iris shine"
+		},
+		{
+			"Id": "ParamLight",
+			"GroupId": "",
+			"Name": "Light shift"
+		},
+		{
+			"Id": "ParamShoulderR",
+			"GroupId": "",
+			"Name": "Right shoulder"
+		},
+		{
+			"Id": "ParamShoulderL",
+			"GroupId": "",
+			"Name": "Left shoulder"
+		},
+		{
+			"Id": "ParamHunch",
+			"GroupId": "",
+			"Name": "Draw shoulders in"
+		},
+		{
+			"Id": "ParamHairCurl",
+			"GroupId": "",
+			"Name": "Long curl"
+		},
+		{
+			"Id": "ParamHairTip",
+			"GroupId": "",
+			"Name": "Curl ends"
+		},
+		{
+			"Id": "ParamBreeze",
+			"GroupId": "",
+			"Name": "Loose strands"
+		},
+		{
+			"Id": "ParamTie",
+			"GroupId": "",
+			"Name": "Tie swing"
+		},
+		{
+			"Id": "ParamCuff",
+			"GroupId": "",
+			"Name": "Rolled cuffs"
+		},
+		{
+			"Id": "ParamHem",
+			"GroupId": "",
+			"Name": "Coat follow"
+		},
+		{
+			"Id": "ParamCollar",
+			"GroupId": "",
+			"Name": "Collar points"
+		},
+		{
+			"Id": "ParamSmirk",
+			"GroupId": "",
+			"Name": "Smile offset"
+		},
+		{
+			"Id": "ParamRound",
+			"GroupId": "",
+			"Name": "Lip rounding"
+		},
+		{
+			"Id": "ParamTongue",
+			"GroupId": "",
+			"Name": "Tongue lift"
+		},
+		{
+			"Id": "ParamLipPose",
+			"GroupId": "",
+			"Name": "Lip drawing"
+		},
+		{
+			"Id": "ParamSilence",
+			"GroupId": "",
+			"Name": "Voice silence"
+		},
+		{
+			"Id": "ParamA",
+			"GroupId": "",
+			"Name": "Voice A"
+		},
+		{
+			"Id": "ParamI",
+			"GroupId": "",
+			"Name": "Voice I"
+		},
+		{
+			"Id": "ParamU",
+			"GroupId": "",
+			"Name": "Voice U"
+		},
+		{
+			"Id": "ParamE",
+			"GroupId": "",
+			"Name": "Voice E"
+		},
+		{
+			"Id": "ParamO",
+			"GroupId": "",
+			"Name": "Voice O"
+		},
+		{
+			"Id": "ParamWeight",
+			"GroupId": "",
+			"Name": "Shift weight"
+		},
+		{
+			"Id": "ParamReachR",
+			"GroupId": "",
+			"Name": "Right elbow"
+		},
+		{
+			"Id": "ParamReachL",
+			"GroupId": "",
+			"Name": "Left elbow"
+		},
+		{
+			"Id": "ParamWristR",
+			"GroupId": "",
+			"Name": "Right wrist"
+		},
+		{
+			"Id": "ParamWristL",
+			"GroupId": "",
+			"Name": "Left wrist"
+		},
+		{
+			"Id": "ParamCurlR",
+			"GroupId": "",
+			"Name": "Right fingers"
+		},
+		{
+			"Id": "ParamCurlL",
+			"GroupId": "",
+			"Name": "Left fingers"
+		},
+		{
+			"Id": "ParamKneeR",
+			"GroupId": "",
+			"Name": "Right knee"
+		},
+		{
+			"Id": "ParamKneeL",
+			"GroupId": "",
+			"Name": "Left knee"
+		},
+		{
+			"Id": "ParamHeelR",
+			"GroupId": "",
+			"Name": "Right heel lift"
+		},
+		{
+			"Id": "ParamHeelL",
+			"GroupId": "",
+			"Name": "Left heel lift"
+		},
+		{
+			"Id": "ParamEase",
+			"GroupId": "",
+			"Name": "Wrist follow"
+		},
+		{
+			"Id": "ParamDrape",
+			"GroupId": "",
+			"Name": "Jacket hem lag"
+		},
+		{
+			"Id": "ParamZip",
+			"GroupId": "",
+			"Name": "Zipper pulls"
+		},
+		{
+			"Id": "ParamFlutter",
+			"GroupId": "",
+			"Name": "Boot flaps"
+		}
+	],
+	"ParameterGroups": [],
+	"Parts": [
+		{
+			"Id": "Part",
+			"Name": "Brow tips"
+		},
+		{
+			"Id": "Part2",
+			"Name": "Lashes L"
+		},
+		{
+			"Id": "Part3",
+			"Name": "Lashes R"
+		},
+		{
+			"Id": "Part4",
+			"Name": "Crown light"
+		},
+		{
+			"Id": "Part5",
+			"Name": "Loose bangs"
+		},
+		{
+			"Id": "Part6",
+			"Name": "Fringe light"
+		},
+		{
+			"Id": "Part7",
+			"Name": "Part"
+		},
+		{
+			"Id": "Part8",
+			"Name": "Fringe strands"
+		},
+		{
+			"Id": "Part9",
+			"Name": "Outer fringe"
+		},
+		{
+			"Id": "Part10",
+			"Name": "Side flyaways"
+		},
+		{
+			"Id": "Part11",
+			"Name": "Loose edges"
+		},
+		{
+			"Id": "Part12",
+			"Name": "Fine side locks"
+		},
+		{
+			"Id": "Part13",
+			"Name": "Side locks"
+		},
+		{
+			"Id": "Part14",
+			"Name": "Side shadow"
+		},
+		{
+			"Id": "Part15",
+			"Name": "Ear rim"
+		},
+		{
+			"Id": "Temple",
+			"Name": "Temple"
+		},
+		{
+			"Id": "Part16",
+			"Name": "Curl wisps"
+		},
+		{
+			"Id": "Part17",
+			"Name": "Long lock"
+		},
+		{
+			"Id": "Part18",
+			"Name": "Hair contact"
+		},
+		{
+			"Id": "Crown",
+			"Name": "Crown"
+		},
+		{
+			"Id": "Part19",
+			"Name": "Brows L"
+		},
+		{
+			"Id": "Part20",
+			"Name": "Eye L"
+		},
+		{
+			"Id": "Part21",
+			"Name": "Orbit L"
+		},
+		{
+			"Id": "Part22",
+			"Name": "Brows R"
+		},
+		{
+			"Id": "Part23",
+			"Name": "Eye R"
+		},
+		{
+			"Id": "Part24",
+			"Name": "Orbit R"
+		},
+		{
+			"Id": "Alternates",
+			"Name": "Alternates"
+		},
+		{
+			"Id": "Part25",
+			"Name": "Lip line"
+		},
+		{
+			"Id": "Part26",
+			"Name": "Lip tone"
+		},
+		{
+			"Id": "Part27",
+			"Name": "Mouth contours"
+		},
+		{
+			"Id": "Part28",
+			"Name": "Mouth fill"
+		},
+		{
+			"Id": "Part29",
+			"Name": "Cheek detail"
+		},
+		{
+			"Id": "Features",
+			"Name": "Features"
+		},
+		{
+			"Id": "Part30",
+			"Name": "Skin light"
+		},
+		{
+			"Id": "Part31",
+			"Name": "Fringe shadows"
+		},
+		{
+			"Id": "Part32",
+			"Name": "Skin shading"
+		},
+		{
+			"Id": "Face",
+			"Name": "Face"
+		},
+		{
+			"Id": "Ears",
+			"Name": "Ears"
+		},
+		{
+			"Id": "Part33",
+			"Name": "Shirt collar"
+		},
+		{
+			"Id": "Tie",
+			"Name": "Tie"
+		},
+		{
+			"Id": "Necktie",
+			"Name": "Necktie"
+		},
+		{
+			"Id": "Part34",
+			"Name": "Cloth light"
+		},
+		{
+			"Id": "Shirt",
+			"Name": "Shirt"
+		},
+		{
+			"Id": "Cuffs",
+			"Name": "Cuffs"
+		},
+		{
+			"Id": "Part35",
+			"Name": "Khaki straps"
+		},
+		{
+			"Id": "Sleeves",
+			"Name": "Sleeves"
+		},
+		{
+			"Id": "Hands",
+			"Name": "Hands"
+		},
+		{
+			"Id": "Part36",
+			"Name": "Folded fingers"
+		},
+		{
+			"Id": "Part37",
+			"Name": "Wrist underlap"
+		},
+		{
+			"Id": "Part38",
+			"Name": "Front lining"
+		},
+		{
+			"Id": "Part39",
+			"Name": "Khaki folds"
+		},
+		{
+			"Id": "Part40",
+			"Name": "Khaki sleeves"
+		},
+		{
+			"Id": "Yoke",
+			"Name": "Yoke"
+		},
+		{
+			"Id": "Part41",
+			"Name": "Shirt sleeves"
+		},
+		{
+			"Id": "Part42",
+			"Name": "Jacket lining"
+		},
+		{
+			"Id": "Neck",
+			"Name": "Neck"
+		},
+		{
+			"Id": "Part43",
+			"Name": "Elbow underlap"
+		},
+		{
+			"Id": "Waist",
+			"Name": "Waist"
+		},
+		{
+			"Id": "Part44",
+			"Name": "Waist underlap"
+		},
+		{
+			"Id": "Part45",
+			"Name": "Leather light"
+		},
+		{
+			"Id": "Tailoring",
+			"Name": "Tailoring"
+		},
+		{
+			"Id": "Part46",
+			"Name": "Zip hardware"
+		},
+		{
+			"Id": "Part47",
+			"Name": "Patent light"
+		},
+		{
+			"Id": "Boots",
+			"Name": "Boots"
+		},
+		{
+			"Id": "Part48",
+			"Name": "Boot flaps"
+		},
+		{
+			"Id": "Legs",
+			"Name": "Legs"
+		},
+		{
+			"Id": "Part49",
+			"Name": "Boot lining"
+		},
+		{
+			"Id": "Part50",
+			"Name": "Side panels"
+		},
+		{
+			"Id": "Part51",
+			"Name": "Inner coat"
+		},
+		{
+			"Id": "Part52",
+			"Name": "Back flyaways"
+		},
+		{
+			"Id": "Part53",
+			"Name": "Rear outer"
+		},
+		{
+			"Id": "Part54",
+			"Name": "Rear inner"
+		},
+		{
+			"Id": "Part55",
+			"Name": "Back hair"
+		}
+	],
+	"ArtMeshes": [
+		{
+			"Id": "Furrow_L",
+			"Name": "Furrow_L"
+		},
+		{
+			"Id": "Furrow_R",
+			"Name": "Furrow_R"
+		},
+		{
+			"Id": "Inner_brow_L",
+			"Name": "Inner_brow_L"
+		},
+		{
+			"Id": "Inner_brow_R",
+			"Name": "Inner_brow_R"
+		},
+		{
+			"Id": "Arch_L",
+			"Name": "Arch_L"
+		},
+		{
+			"Id": "Arch_R",
+			"Name": "Arch_R"
+		},
+		{
+			"Id": "Contact_crease_L",
+			"Name": "Contact_crease_L"
+		},
+		{
+			"Id": "Happy_fan_L",
+			"Name": "Happy_fan_L"
+		},
+		{
+			"Id": "Closed_tips_L",
+			"Name": "Closed_tips_L"
+		},
+		{
+			"Id": "Contact_L",
+			"Name": "Contact_L"
+		},
+		{
+			"Id": "Lid_glint_L",
+			"Name": "Lid_glint_L"
+		},
+		{
+			"Id": "Wing_L",
+			"Name": "Wing_L"
+		},
+		{
+			"Id": "Lash_fan_L",
+			"Name": "Lash_fan_L"
+		},
+		{
+			"Id": "Upper_lid_L",
+			"Name": "Upper_lid_L"
+		},
+		{
+			"Id": "Contact_crease_R",
+			"Name": "Contact_crease_R"
+		},
+		{
+			"Id": "Happy_fan_R",
+			"Name": "Happy_fan_R"
+		},
+		{
+			"Id": "Closed_tips_R",
+			"Name": "Closed_tips_R"
+		},
+		{
+			"Id": "Contact_R",
+			"Name": "Contact_R"
+		},
+		{
+			"Id": "Lid_glint_R",
+			"Name": "Lid_glint_R"
+		},
+		{
+			"Id": "Wing_R",
+			"Name": "Wing_R"
+		},
+		{
+			"Id": "Lash_fan_R",
+			"Name": "Lash_fan_R"
+		},
+		{
+			"Id": "Upper_lid_R",
+			"Name": "Upper_lid_R"
+		},
+		{
+			"Id": "Copper_rim",
+			"Name": "Copper_rim"
+		},
+		{
+			"Id": "Parting",
+			"Name": "Parting"
+		},
+		{
+			"Id": "Part_wisp_L",
+			"Name": "Part_wisp_L"
+		},
+		{
+			"Id": "Part_wisp_R",
+			"Name": "Part_wisp_R"
+		},
+		{
+			"Id": "Lateral_gloss",
+			"Name": "Lateral_gloss"
+		},
+		{
+			"Id": "Center_reflection",
+			"Name": "Center_reflection"
+		},
+		{
+			"Id": "Bangs_R",
+			"Name": "Bangs_R"
+		},
+		{
+			"Id": "Bangs_L",
+			"Name": "Bangs_L"
+		},
+		{
+			"Id": "Fringe_silk_L",
+			"Name": "Fringe_silk_L"
+		},
+		{
+			"Id": "Fringe_silk_R",
+			"Name": "Fringe_silk_R"
+		},
+		{
+			"Id": "Temple_bang_L",
+			"Name": "Temple_bang_L"
+		},
+		{
+			"Id": "Temple_bang_R",
+			"Name": "Temple_bang_R"
+		},
+		{
+			"Id": "Temple_wisp_L",
+			"Name": "Temple_wisp_L"
+		},
+		{
+			"Id": "Temple_wisp_R",
+			"Name": "Temple_wisp_R"
+		},
+		{
+			"Id": "Light_strand_L",
+			"Name": "Light_strand_L"
+		},
+		{
+			"Id": "Light_strand_R",
+			"Name": "Light_strand_R"
+		},
+		{
+			"Id": "Antenna_L",
+			"Name": "Antenna_L"
+		},
+		{
+			"Id": "Antenna_R",
+			"Name": "Antenna_R"
+		},
+		{
+			"Id": "Jaw_wisp_L",
+			"Name": "Jaw_wisp_L"
+		},
+		{
+			"Id": "Jaw_wisp_R",
+			"Name": "Jaw_wisp_R"
+		},
+		{
+			"Id": "Cheek_lock_L",
+			"Name": "Cheek_lock_L"
+		},
+		{
+			"Id": "Cheek_lock_R",
+			"Name": "Cheek_lock_R"
+		},
+		{
+			"Id": "Long_bang_L",
+			"Name": "Long_bang_L"
+		},
+		{
+			"Id": "Long_bang_R",
+			"Name": "Long_bang_R"
+		},
+		{
+			"Id": "Strand_cast_L",
+			"Name": "Strand_cast_L"
+		},
+		{
+			"Id": "Strand_cast_R",
+			"Name": "Strand_cast_R"
+		},
+		{
+			"Id": "Ear_rim_L",
+			"Name": "Ear_rim_L"
+		},
+		{
+			"Id": "Ear_rim_R",
+			"Name": "Ear_rim_R"
+		},
+		{
+			"Id": "Temple_L",
+			"Name": "Temple_L"
+		},
+		{
+			"Id": "Temple_R",
+			"Name": "Temple_R"
+		},
+		{
+			"Id": "Curl_filament",
+			"Name": "Curl_filament"
+		},
+		{
+			"Id": "Curl_loop",
+			"Name": "Curl_loop"
+		},
+		{
+			"Id": "Loose_tip",
+			"Name": "Loose_tip"
+		},
+		{
+			"Id": "Wave_glint",
+			"Name": "Wave_glint"
+		},
+		{
+			"Id": "Shoulder_wave",
+			"Name": "Shoulder_wave"
+		},
+		{
+			"Id": "Wave_spur",
+			"Name": "Wave_spur"
+		},
+		{
+			"Id": "Wave_tail",
+			"Name": "Wave_tail"
+		},
+		{
+			"Id": "Tips_shadow",
+			"Name": "Tips_shadow"
+		},
+		{
+			"Id": "Curl_shadow",
+			"Name": "Curl_shadow"
+		},
+		{
+			"Id": "Crown_base",
+			"Name": "Crown_base"
+		},
+		{
+			"Id": "Brow_shade_L",
+			"Name": "Brow_shade_L"
+		},
+		{
+			"Id": "Brow_L",
+			"Name": "Brow_L"
+		},
+		{
+			"Id": "Wet_line_L",
+			"Name": "Wet_line_L"
+		},
+		{
+			"Id": "Fine_lashes_L",
+			"Name": "Fine_lashes_L"
+		},
+		{
+			"Id": "Lower_lid_L",
+			"Name": "Lower_lid_L"
+		},
+		{
+			"Id": "Glimmer_L",
+			"Name": "Glimmer_L"
+		},
+		{
+			"Id": "Pin_light_L",
+			"Name": "Pin_light_L"
+		},
+		{
+			"Id": "Prism_L",
+			"Name": "Prism_L"
+		},
+		{
+			"Id": "Catchlights_L",
+			"Name": "Catchlights_L"
+		},
+		{
+			"Id": "Reflection_L",
+			"Name": "Reflection_L"
+		},
+		{
+			"Id": "Shade_L",
+			"Name": "Shade_L"
+		},
+		{
+			"Id": "Pupil_L",
+			"Name": "Pupil_L"
+		},
+		{
+			"Id": "Iris_light_L",
+			"Name": "Iris_light_L"
+		},
+		{
+			"Id": "Iris_L",
+			"Name": "Iris_L"
+		},
+		{
+			"Id": "Sclera_L",
+			"Name": "Sclera_L"
+		},
+		{
+			"Id": "Crease_L",
+			"Name": "Crease_L"
+		},
+		{
+			"Id": "Socket_L",
+			"Name": "Socket_L"
+		},
+		{
+			"Id": "Brow_shade_R",
+			"Name": "Brow_shade_R"
+		},
+		{
+			"Id": "Brow_R",
+			"Name": "Brow_R"
+		},
+		{
+			"Id": "Wet_line_R",
+			"Name": "Wet_line_R"
+		},
+		{
+			"Id": "Fine_lashes_R",
+			"Name": "Fine_lashes_R"
+		},
+		{
+			"Id": "Lower_lid_R",
+			"Name": "Lower_lid_R"
+		},
+		{
+			"Id": "Glimmer_R",
+			"Name": "Glimmer_R"
+		},
+		{
+			"Id": "Pin_light_R",
+			"Name": "Pin_light_R"
+		},
+		{
+			"Id": "Prism_R",
+			"Name": "Prism_R"
+		},
+		{
+			"Id": "Catchlights_R",
+			"Name": "Catchlights_R"
+		},
+		{
+			"Id": "Reflection_R",
+			"Name": "Reflection_R"
+		},
+		{
+			"Id": "Shade_R",
+			"Name": "Shade_R"
+		},
+		{
+			"Id": "Pupil_R",
+			"Name": "Pupil_R"
+		},
+		{
+			"Id": "Iris_light_R",
+			"Name": "Iris_light_R"
+		},
+		{
+			"Id": "Iris_R",
+			"Name": "Iris_R"
+		},
+		{
+			"Id": "Sclera_R",
+			"Name": "Sclera_R"
+		},
+		{
+			"Id": "Crease_R",
+			"Name": "Crease_R"
+		},
+		{
+			"Id": "Socket_R",
+			"Name": "Socket_R"
+		},
+		{
+			"Id": "Grin",
+			"Name": "Grin"
+		},
+		{
+			"Id": "Hesitate",
+			"Name": "Hesitate"
+		},
+		{
+			"Id": "Doubt",
+			"Name": "Doubt"
+		},
+		{
+			"Id": "Lip_sheen",
+			"Name": "Lip_sheen"
+		},
+		{
+			"Id": "Dimple_L",
+			"Name": "Dimple_L"
+		},
+		{
+			"Id": "Dimple_R",
+			"Name": "Dimple_R"
+		},
+		{
+			"Id": "Lip_light",
+			"Name": "Lip_light"
+		},
+		{
+			"Id": "Corner_L",
+			"Name": "Corner_L"
+		},
+		{
+			"Id": "Corner_R",
+			"Name": "Corner_R"
+		},
+		{
+			"Id": "Lower_lip",
+			"Name": "Lower_lip"
+		},
+		{
+			"Id": "Upper_lip",
+			"Name": "Upper_lip"
+		},
+		{
+			"Id": "Lip_tint",
+			"Name": "Lip_tint"
+		},
+		{
+			"Id": "Lower_open",
+			"Name": "Lower_open"
+		},
+		{
+			"Id": "Upper_open",
+			"Name": "Upper_open"
+		},
+		{
+			"Id": "Upper_teeth",
+			"Name": "Upper_teeth"
+		},
+		{
+			"Id": "Lower_teeth",
+			"Name": "Lower_teeth"
+		},
+		{
+			"Id": "Tongue_gloss",
+			"Name": "Tongue_gloss"
+		},
+		{
+			"Id": "Tongue",
+			"Name": "Tongue"
+		},
+		{
+			"Id": "Throat",
+			"Name": "Throat"
+		},
+		{
+			"Id": "Oral_cavity",
+			"Name": "Oral_cavity"
+		},
+		{
+			"Id": "Dew_L",
+			"Name": "Dew_L"
+		},
+		{
+			"Id": "Dew_R",
+			"Name": "Dew_R"
+		},
+		{
+			"Id": "Cheek_rise_L",
+			"Name": "Cheek_rise_L"
+		},
+		{
+			"Id": "Cheek_rise_R",
+			"Name": "Cheek_rise_R"
+		},
+		{
+			"Id": "Nose_light",
+			"Name": "Nose_light"
+		},
+		{
+			"Id": "Nose_shadow",
+			"Name": "Nose_shadow"
+		},
+		{
+			"Id": "Warmth_L",
+			"Name": "Warmth_L"
+		},
+		{
+			"Id": "Warmth_R",
+			"Name": "Warmth_R"
+		},
+		{
+			"Id": "Hatching_L",
+			"Name": "Hatching_L"
+		},
+		{
+			"Id": "Hatching_R",
+			"Name": "Hatching_R"
+		},
+		{
+			"Id": "Peach_L",
+			"Name": "Peach_L"
+		},
+		{
+			"Id": "Peach_R",
+			"Name": "Peach_R"
+		},
+		{
+			"Id": "Center_cast",
+			"Name": "Center_cast"
+		},
+		{
+			"Id": "Bangs_cast_L",
+			"Name": "Bangs_cast_L"
+		},
+		{
+			"Id": "Bangs_cast_R",
+			"Name": "Bangs_cast_R"
+		},
+		{
+			"Id": "Temple_tint_L",
+			"Name": "Temple_tint_L"
+		},
+		{
+			"Id": "Temple_tint_R",
+			"Name": "Temple_tint_R"
+		},
+		{
+			"Id": "Face_base",
+			"Name": "Face_base"
+		},
+		{
+			"Id": "Ear_L",
+			"Name": "Ear_L"
+		},
+		{
+			"Id": "Ear_R",
+			"Name": "Ear_R"
+		},
+		{
+			"Id": "Stud_glint",
+			"Name": "Stud_glint"
+		},
+		{
+			"Id": "Stud",
+			"Name": "Stud"
+		},
+		{
+			"Id": "Fastener",
+			"Name": "Fastener"
+		},
+		{
+			"Id": "Point_L",
+			"Name": "Point_L"
+		},
+		{
+			"Id": "Point_R",
+			"Name": "Point_R"
+		},
+		{
+			"Id": "Knot_flash",
+			"Name": "Knot_flash"
+		},
+		{
+			"Id": "Red_knot",
+			"Name": "Red_knot"
+		},
+		{
+			"Id": "Knot_seam",
+			"Name": "Knot_seam"
+		},
+		{
+			"Id": "Under_knot_L",
+			"Name": "Under_knot_L"
+		},
+		{
+			"Id": "Under_knot_R",
+			"Name": "Under_knot_R"
+		},
+		{
+			"Id": "Under_collar",
+			"Name": "Under_collar"
+		},
+		{
+			"Id": "Silk_flash",
+			"Name": "Silk_flash"
+		},
+		{
+			"Id": "Silk_tail",
+			"Name": "Silk_tail"
+		},
+		{
+			"Id": "Tie_shadow",
+			"Name": "Tie_shadow"
+		},
+		{
+			"Id": "Lapel_cast_L",
+			"Name": "Lapel_cast_L"
+		},
+		{
+			"Id": "Lapel_cast_R",
+			"Name": "Lapel_cast_R"
+		},
+		{
+			"Id": "Side_tension_L",
+			"Name": "Side_tension_L"
+		},
+		{
+			"Id": "Side_tension_R",
+			"Name": "Side_tension_R"
+		},
+		{
+			"Id": "Pocket_welt",
+			"Name": "Pocket_welt"
+		},
+		{
+			"Id": "Pocket",
+			"Name": "Pocket"
+		},
+		{
+			"Id": "Silk_light",
+			"Name": "Silk_light"
+		},
+		{
+			"Id": "Gather_L",
+			"Name": "Gather_L"
+		},
+		{
+			"Id": "Gather_R",
+			"Name": "Gather_R"
+		},
+		{
+			"Id": "Arm_seam_L",
+			"Name": "Arm_seam_L"
+		},
+		{
+			"Id": "Arm_seam_R",
+			"Name": "Arm_seam_R"
+		},
+		{
+			"Id": "Blouse_front",
+			"Name": "Blouse_front"
+		},
+		{
+			"Id": "Cuff_light_L",
+			"Name": "Cuff_light_L"
+		},
+		{
+			"Id": "Cuff_light_R",
+			"Name": "Cuff_light_R"
+		},
+		{
+			"Id": "Rolled_edge_L",
+			"Name": "Rolled_edge_L"
+		},
+		{
+			"Id": "Rolled_edge_R",
+			"Name": "Rolled_edge_R"
+		},
+		{
+			"Id": "Metal_glint_L",
+			"Name": "Metal_glint_L"
+		},
+		{
+			"Id": "Metal_glint_R",
+			"Name": "Metal_glint_R"
+		},
+		{
+			"Id": "Buckle_L",
+			"Name": "Buckle_L"
+		},
+		{
+			"Id": "Buckle_R",
+			"Name": "Buckle_R"
+		},
+		{
+			"Id": "Band_L",
+			"Name": "Band_L"
+		},
+		{
+			"Id": "Band_R",
+			"Name": "Band_R"
+		},
+		{
+			"Id": "Rib_light_L",
+			"Name": "Rib_light_L"
+		},
+		{
+			"Id": "Rib_light_R",
+			"Name": "Rib_light_R"
+		},
+		{
+			"Id": "Wrist_cuff_L",
+			"Name": "Wrist_cuff_L"
+		},
+		{
+			"Id": "Wrist_cuff_R",
+			"Name": "Wrist_cuff_R"
+		},
+		{
+			"Id": "Sleeve_lower_L",
+			"Name": "Sleeve_lower_L"
+		},
+		{
+			"Id": "Sleeve_lower_R",
+			"Name": "Sleeve_lower_R"
+		},
+		{
+			"Id": "Cuff_inside_L",
+			"Name": "Cuff_inside_L"
+		},
+		{
+			"Id": "Cuff_inside_R",
+			"Name": "Cuff_inside_R"
+		},
+		{
+			"Id": "Cuff_cast_L",
+			"Name": "Cuff_cast_L"
+		},
+		{
+			"Id": "Cuff_cast_R",
+			"Name": "Cuff_cast_R"
+		},
+		{
+			"Id": "Thumb_L",
+			"Name": "Thumb_L"
+		},
+		{
+			"Id": "Thumb_R",
+			"Name": "Thumb_R"
+		},
+		{
+			"Id": "Index_L",
+			"Name": "Index_L"
+		},
+		{
+			"Id": "Index_R",
+			"Name": "Index_R"
+		},
+		{
+			"Id": "Palm_L",
+			"Name": "Palm_L"
+		},
+		{
+			"Id": "Palm_R",
+			"Name": "Palm_R"
+		},
+		{
+			"Id": "Middle_L",
+			"Name": "Middle_L"
+		},
+		{
+			"Id": "Middle_R",
+			"Name": "Middle_R"
+		},
+		{
+			"Id": "Ring_L",
+			"Name": "Ring_L"
+		},
+		{
+			"Id": "Ring_R",
+			"Name": "Ring_R"
+		},
+		{
+			"Id": "Little_L",
+			"Name": "Little_L"
+		},
+		{
+			"Id": "Little_R",
+			"Name": "Little_R"
+		},
+		{
+			"Id": "Wrist_skin_L",
+			"Name": "Wrist_skin_L"
+		},
+		{
+			"Id": "Wrist_skin_R",
+			"Name": "Wrist_skin_R"
+		},
+		{
+			"Id": "Jacket_return_shadow_L",
+			"Name": "Jacket_return_shadow_L"
+		},
+		{
+			"Id": "Jacket_return_shadow_R",
+			"Name": "Jacket_return_shadow_R"
+		},
+		{
+			"Id": "Coat_turn_L",
+			"Name": "Coat_turn_L"
+		},
+		{
+			"Id": "Coat_turn_R",
+			"Name": "Coat_turn_R"
+		},
+		{
+			"Id": "Lower_sheen_L",
+			"Name": "Lower_sheen_L"
+		},
+		{
+			"Id": "Lower_sheen_R",
+			"Name": "Lower_sheen_R"
+		},
+		{
+			"Id": "Jacket_L",
+			"Name": "Jacket_L"
+		},
+		{
+			"Id": "Jacket_R",
+			"Name": "Jacket_R"
+		},
+		{
+			"Id": "White_shirt",
+			"Name": "White_shirt"
+		},
+		{
+			"Id": "Shoulder_crease_L",
+			"Name": "Shoulder_crease_L"
+		},
+		{
+			"Id": "Shoulder_crease_R",
+			"Name": "Shoulder_crease_R"
+		},
+		{
+			"Id": "Tuck_L",
+			"Name": "Tuck_L"
+		},
+		{
+			"Id": "Tuck_R",
+			"Name": "Tuck_R"
+		},
+		{
+			"Id": "Shirtsleeve_L",
+			"Name": "Shirtsleeve_L"
+		},
+		{
+			"Id": "Shirtsleeve_R",
+			"Name": "Shirtsleeve_R"
+		},
+		{
+			"Id": "Inner_coat_L",
+			"Name": "Inner_coat_L"
+		},
+		{
+			"Id": "Inner_coat_R",
+			"Name": "Inner_coat_R"
+		},
+		{
+			"Id": "Chin_shadow",
+			"Name": "Chin_shadow"
+		},
+		{
+			"Id": "Neck_base",
+			"Name": "Neck_base"
+		},
+		{
+			"Id": "Sleeve_bridge_L",
+			"Name": "Sleeve_bridge_L"
+		},
+		{
+			"Id": "Sleeve_bridge_R",
+			"Name": "Sleeve_bridge_R"
+		},
+		{
+			"Id": "Clasp_light",
+			"Name": "Clasp_light"
+		},
+		{
+			"Id": "Clasp",
+			"Name": "Clasp"
+		},
+		{
+			"Id": "Belt_keeper_L",
+			"Name": "Belt_keeper_L"
+		},
+		{
+			"Id": "Belt_keeper_R",
+			"Name": "Belt_keeper_R"
+		},
+		{
+			"Id": "Belt",
+			"Name": "Belt"
+		},
+		{
+			"Id": "Shirt_return",
+			"Name": "Shirt_return"
+		},
+		{
+			"Id": "Blouse_tuck",
+			"Name": "Blouse_tuck"
+		},
+		{
+			"Id": "Shorts_shine_L",
+			"Name": "Shorts_shine_L"
+		},
+		{
+			"Id": "Shorts_shine_R",
+			"Name": "Shorts_shine_R"
+		},
+		{
+			"Id": "Shorts_crease_L",
+			"Name": "Shorts_crease_L"
+		},
+		{
+			"Id": "Shorts_crease_R",
+			"Name": "Shorts_crease_R"
+		},
+		{
+			"Id": "Pocket_slant_L",
+			"Name": "Pocket_slant_L"
+		},
+		{
+			"Id": "Pocket_slant_R",
+			"Name": "Pocket_slant_R"
+		},
+		{
+			"Id": "Shorts_body",
+			"Name": "Shorts_body"
+		},
+		{
+			"Id": "Zip_pull_L",
+			"Name": "Zip_pull_L"
+		},
+		{
+			"Id": "Zip_pull_R",
+			"Name": "Zip_pull_R"
+		},
+		{
+			"Id": "Zip_teeth_L",
+			"Name": "Zip_teeth_L"
+		},
+		{
+			"Id": "Zip_teeth_R",
+			"Name": "Zip_teeth_R"
+		},
+		{
+			"Id": "Toe_spark_L",
+			"Name": "Toe_spark_L"
+		},
+		{
+			"Id": "Toe_spark_R",
+			"Name": "Toe_spark_R"
+		},
+		{
+			"Id": "Toe_light_L",
+			"Name": "Toe_light_L"
+		},
+		{
+			"Id": "Toe_light_R",
+			"Name": "Toe_light_R"
+		},
+		{
+			"Id": "Boot_rim_L",
+			"Name": "Boot_rim_L"
+		},
+		{
+			"Id": "Boot_rim_R",
+			"Name": "Boot_rim_R"
+		},
+		{
+			"Id": "Shaft_light_L",
+			"Name": "Shaft_light_L"
+		},
+		{
+			"Id": "Shaft_light_R",
+			"Name": "Shaft_light_R"
+		},
+		{
+			"Id": "Leather_L",
+			"Name": "Leather_L"
+		},
+		{
+			"Id": "Leather_R",
+			"Name": "Leather_R"
+		},
+		{
+			"Id": "Outsole_L",
+			"Name": "Outsole_L"
+		},
+		{
+			"Id": "Outsole_R",
+			"Name": "Outsole_R"
+		},
+		{
+			"Id": "Inner_flap_L",
+			"Name": "Inner_flap_L"
+		},
+		{
+			"Id": "Inner_flap_R",
+			"Name": "Inner_flap_R"
+		},
+		{
+			"Id": "Outer_flap_L",
+			"Name": "Outer_flap_L"
+		},
+		{
+			"Id": "Outer_flap_R",
+			"Name": "Outer_flap_R"
+		},
+		{
+			"Id": "Boot_gusset_L",
+			"Name": "Boot_gusset_L"
+		},
+		{
+			"Id": "Boot_gusset_R",
+			"Name": "Boot_gusset_R"
+		},
+		{
+			"Id": "Knee_fold_L",
+			"Name": "Knee_fold_L"
+		},
+		{
+			"Id": "Knee_fold_R",
+			"Name": "Knee_fold_R"
+		},
+		{
+			"Id": "Patella_light_L",
+			"Name": "Patella_light_L"
+		},
+		{
+			"Id": "Patella_light_R",
+			"Name": "Patella_light_R"
+		},
+		{
+			"Id": "Shin_L",
+			"Name": "Shin_L"
+		},
+		{
+			"Id": "Shin_R",
+			"Name": "Shin_R"
+		},
+		{
+			"Id": "Hose_shadow_L",
+			"Name": "Hose_shadow_L"
+		},
+		{
+			"Id": "Hose_shadow_R",
+			"Name": "Hose_shadow_R"
+		},
+		{
+			"Id": "Thigh_L",
+			"Name": "Thigh_L"
+		},
+		{
+			"Id": "Thigh_R",
+			"Name": "Thigh_R"
+		},
+		{
+			"Id": "Boot_inside_L",
+			"Name": "Boot_inside_L"
+		},
+		{
+			"Id": "Boot_inside_R",
+			"Name": "Boot_inside_R"
+		},
+		{
+			"Id": "Hem_turn_L",
+			"Name": "Hem_turn_L"
+		},
+		{
+			"Id": "Hem_turn_R",
+			"Name": "Hem_turn_R"
+		},
+		{
+			"Id": "Coattail_L",
+			"Name": "Coattail_L"
+		},
+		{
+			"Id": "Coattail_R",
+			"Name": "Coattail_R"
+		},
+		{
+			"Id": "Hem_rib",
+			"Name": "Hem_rib"
+		},
+		{
+			"Id": "Hem_back",
+			"Name": "Hem_back"
+		},
+		{
+			"Id": "Outer_sweep_L",
+			"Name": "Outer_sweep_L"
+		},
+		{
+			"Id": "Outer_sweep_R",
+			"Name": "Outer_sweep_R"
+		},
+		{
+			"Id": "Silk_L",
+			"Name": "Silk_L"
+		},
+		{
+			"Id": "Silk_R",
+			"Name": "Silk_R"
+		},
+		{
+			"Id": "Ribbon_L",
+			"Name": "Ribbon_L"
+		},
+		{
+			"Id": "Ribbon_R",
+			"Name": "Ribbon_R"
+		},
+		{
+			"Id": "Inner_lock_L",
+			"Name": "Inner_lock_L"
+		},
+		{
+			"Id": "Inner_lock_R",
+			"Name": "Inner_lock_R"
+		},
+		{
+			"Id": "Nape",
+			"Name": "Nape"
+		}
+	]
+}

@@ -1,0 +1,7 @@
+# 安装器随包的运行环境，不纳入版本库；可用 desktop_pet/requirements.txt 重建
+/.petenv/
+/python/
+
+# Inno Setup 安装时在本机生成的卸载程序
+/unins000.dat
+/unins000.exe

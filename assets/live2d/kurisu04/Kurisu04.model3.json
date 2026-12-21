@@ -1,0 +1,242 @@
+{
+  "Version": 3,
+  "FileReferences": {
+    "Moc": "Kurisu04.moc3",
+    "Textures": [
+      "Kurisu04.4096/texture_00.png"
+    ],
+    "Physics": "Kurisu04.physics3.json",
+    "DisplayInfo": "Kurisu04.cdi3.json",
+    "Motions": {
+      "nod": [
+        {
+          "File": "animations/nod.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        },
+        {
+          "File": "animations/nod2.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "tilt": [
+        {
+          "File": "animations/tilt.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        },
+        {
+          "File": "animations/tilt2.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "startle": [
+        {
+          "File": "animations/startle.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        },
+        {
+          "File": "animations/startle2.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "shake": [
+        {
+          "File": "animations/shake.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "hello": [
+        {
+          "File": "animations/hello.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "oh": [
+        {
+          "File": "animations/oh.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "notice": [
+        {
+          "File": "animations/notice.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "giggle": [
+        {
+          "File": "animations/giggle.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "wink": [
+        {
+          "File": "animations/wink.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "shy": [
+        {
+          "File": "animations/shy.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "sigh": [
+        {
+          "File": "animations/sigh.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "Posture": [
+        {
+          "File": "animations/Settle.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        },
+        {
+          "File": "animations/Aside.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        },
+        {
+          "File": "animations/Consider.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        },
+        {
+          "File": "animations/Lean.motion3.json",
+          "FadeInTime": 0.14,
+          "FadeOutTime": 0.23
+        }
+      ],
+      "Idle": [
+        {
+          "File": "animations/Breathe.motion3.json",
+          "FadeInTime": 0.13,
+          "FadeOutTime": 0.2
+        }
+      ],
+      "Brighten": [
+        {
+          "File": "animations/Brighten.motion3.json",
+          "FadeInTime": 0.24,
+          "FadeOutTime": 0.31
+        }
+      ],
+      "Flustered": [
+        {
+          "File": "animations/Flustered.motion3.json",
+          "FadeInTime": 0.12,
+          "FadeOutTime": 0.29
+        }
+      ],
+      "Pleased": [
+        {
+          "File": "animations/Pleased.motion3.json",
+          "FadeInTime": 0.12,
+          "FadeOutTime": 0.29
+        }
+      ],
+      "UpHere": [
+        {
+          "File": "animations/UpHere.motion3.json",
+          "FadeInTime": 0.22,
+          "FadeOutTime": 0.36
+        }
+      ],
+      "OnePhoto": [
+        {
+          "File": "animations/OnePhoto.motion3.json",
+          "FadeInTime": 0.22,
+          "FadeOutTime": 0.36
+        }
+      ],
+      "NotReady": [
+        {
+          "File": "animations/NotReady.motion3.json",
+          "FadeInTime": 0.22,
+          "FadeOutTime": 0.36
+        }
+      ],
+      "InThePicture": [
+        {
+          "File": "animations/InThePicture.motion3.json",
+          "FadeInTime": 0.22,
+          "FadeOutTime": 0.36
+        }
+      ]
+    },
+    "Expressions": [
+      {
+        "Name": "calm",
+        "File": "expressions/calm.exp3.json"
+      },
+      {
+        "Name": "pleased",
+        "File": "expressions/pleased.exp3.json"
+      },
+      {
+        "Name": "thinking",
+        "File": "expressions/thinking.exp3.json"
+      },
+      {
+        "Name": "annoyed",
+        "File": "expressions/annoyed.exp3.json"
+      },
+      {
+        "Name": "flustered",
+        "File": "expressions/flustered.exp3.json"
+      },
+      {
+        "Name": "working",
+        "File": "expressions/working.exp3.json"
+      },
+      {
+        "Name": "waiting",
+        "File": "expressions/waiting.exp3.json"
+      },
+      {
+        "Name": "alert",
+        "File": "expressions/alert.exp3.json"
+      },
+      {
+        "Name": "soft",
+        "File": "expressions/soft.exp3.json"
+      },
+      {
+        "Name": "proud",
+        "File": "expressions/proud.exp3.json"
+      }
+    ]
+  },
+  "Groups": [
+    {
+      "Target": "Parameter",
+      "Name": "EyeBlink",
+      "Ids": [
+        "ParamEyeLOpen",
+        "ParamEyeROpen"
+      ]
+    },
+    {
+      "Target": "Parameter",
+      "Name": "LipSync",
+      "Ids": [
+        "ParamMouthOpenY"
+      ]
+    }
+  ]
+}
