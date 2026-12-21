@@ -1,7 +1,23 @@
-# 安装器随包的运行环境，不纳入版本库；可用 desktop_pet/requirements.txt 重建
+# 本仓库只保留核心代码；以下运行环境、第三方二进制和素材不纳入版本库
+
+# 安装器随包的运行环境，可用 desktop_pet/requirements.txt 重建
 /.petenv/
 /python/
 
-# Inno Setup 安装时在本机生成的卸载程序
+# 安装器在本机生成的卸载程序
 /unins000.dat
 /unins000.exe
+
+# 第三方二进制：speech.cpp 运行时、随包的飞书 CLI
+/tts_cpp/
+/desktop_pet/work_agent/bin/
+
+# Live2D 模型、图标、截图和参考音频等素材
+/assets/
+/alignment/
+/amadeus.ico
+/desktop_pet/preview*.png
+
+# 安装包说明与上游 TTS 项目文档
+/INSTALL_NOTICE.txt
+/Irodori-TTS/
